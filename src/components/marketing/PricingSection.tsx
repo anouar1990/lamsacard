@@ -155,6 +155,13 @@ export function PricingSection() {
                 >
                   {plan.ctaLabel}
                 </Link>
+                <p
+                  className={`mt-2.5 text-center text-[11px] ${
+                    plan.highlighted ? "text-white/65" : "text-muted"
+                  }`}
+                >
+                  تجربة 14 يوم · بدون التزام · حماية القانون 09-08
+                </p>
               </div>
             );
           })}

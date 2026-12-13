@@ -1,11 +1,33 @@
 "use client";
 
-import React, { useRef, useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import { Pause, Play, RotateCcw, Sparkles } from "lucide-react";
 
 export function ExplainerVideoSection() {
+  const sectionRef = useRef<HTMLElement | null>(null);
   const videoRef = useRef<HTMLVideoElement | null>(null);
-  const [isPlaying, setIsPlaying] = useState(true);
+  const [isPlaying, setIsPlaying] = useState(false);
+
+  useEffect(() => {
+    const section = sectionRef.current;
+    const video = videoRef.current;
+    if (!section || !video || typeof IntersectionObserver === "undefined") return;
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const visible = entries[0]?.isIntersecting;
+        if (visible) {
+          void video.play().catch(() => undefined);
+        } else if (!video.paused) {
+          video.pause();
+        }
+      },
+      { threshold: 0.35 }
+    );
+
+    observer.observe(section);
+    return () => observer.disconnect();
+  }, []);
 
   function togglePlay() {
     const video = videoRef.current;
@@ -28,7 +50,11 @@ export function ExplainerVideoSection() {
   }
 
   return (
-    <section id="video-explainer" className="scroll-mt-24 bg-canvas py-16 sm:py-20">
+    <section
+      ref={sectionRef}
+      id="video-explainer"
+      className="scroll-mt-24 bg-canvas py-16 sm:py-20"
+    >
       <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
         <div className="text-center">
           <span className="inline-flex items-center gap-1.5 rounded-full border border-orange/25 bg-cream px-4 py-1 text-xs font-bold text-orange">
@@ -89,7 +115,7 @@ export function ExplainerVideoSection() {
               ref={videoRef}
               src="/videos/lamsacard-explainer.mp4"
               poster="/images/hero-cafe-scan.jpg"
-              autoPlay
+              preload="metadata"
               loop
               muted
               playsInline

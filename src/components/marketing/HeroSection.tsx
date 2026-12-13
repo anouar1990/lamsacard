@@ -163,14 +163,19 @@ export function HeroSection() {
               </Link>
             </div>
 
+            <p className="mt-3 text-xs font-semibold text-muted">
+              ابتداءً من <strong className="font-num text-navy">99 درهم/شهر</strong> · تجربة{" "}
+              <strong className="font-num text-navy">14 يوم</strong> مجانية · بلا بطاقة بنكية وبلا التزام.
+            </p>
+
             {/* Compact Trust Pills */}
-            <ul className="mt-8 flex flex-wrap gap-2.5">
+            <ul className="mt-6 flex flex-wrap gap-2">
               {TRUST_POINTS.map((point) => (
                 <li
                   key={point}
-                  className="glass-pill inline-flex items-center gap-2 rounded-full px-3.5 py-2 text-xs font-semibold text-navy"
+                  className="glass-pill inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-[11px] font-semibold text-navy sm:px-3.5 sm:py-2 sm:text-xs"
                 >
-                  <CheckCircle2 className="h-4 w-4 shrink-0 text-success" />
+                  <CheckCircle2 className="h-3.5 w-3.5 shrink-0 text-success sm:h-4 sm:w-4" />
                   <span>{point}</span>
                 </li>
               ))}
