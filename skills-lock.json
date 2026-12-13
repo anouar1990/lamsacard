@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "landing-page-conversion-audit": {
+      "commit": "11d0fc793562413c9506e635297552b841bdf0a2",
+      "computedHash": "1e046376acd2798b92ae506b243e472c938223047a5d69f2845b29888f26e674",
+      "skillPath": "landing-page-conversion-audit/SKILL.md",
+      "source": "autonnel/autonnel-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
