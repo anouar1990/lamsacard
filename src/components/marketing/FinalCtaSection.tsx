@@ -6,14 +6,14 @@ export function FinalCtaSection() {
   return (
     <section className="bg-surface pb-20 pt-4 sm:pb-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="relative overflow-hidden rounded-[36px] bg-navy px-6 py-16 text-center text-white shadow-[0_30px_70px_-24px_rgba(23,36,59,0.5)] sm:px-12 sm:py-20">
+        <div className="relative overflow-hidden rounded-[36px] bg-navy px-6 py-16 text-center text-white shadow-[0_30px_70px_-24px_rgba(11,11,13,0.5)] sm:px-12 sm:py-20">
           {/* Subtle warm-orange corner glow */}
           <div
-            className="pointer-events-none absolute -bottom-24 -end-24 h-80 w-80 rounded-full bg-[radial-gradient(circle_at_center,rgba(244,122,56,0.32),transparent_65%)]"
+            className="pointer-events-none absolute -bottom-24 -end-24 h-80 w-80 rounded-full bg-[radial-gradient(circle_at_center,rgba(250,204,21,0.32),transparent_65%)]"
             aria-hidden="true"
           />
           <div
-            className="pointer-events-none absolute -start-24 -top-24 h-72 w-72 rounded-full bg-[radial-gradient(circle_at_center,rgba(244,122,56,0.18),transparent_65%)]"
+            className="pointer-events-none absolute -start-24 -top-24 h-72 w-72 rounded-full bg-[radial-gradient(circle_at_center,rgba(250,204,21,0.18),transparent_65%)]"
             aria-hidden="true"
           />
 
@@ -32,7 +32,7 @@ export function FinalCtaSection() {
             <div className="mt-9 flex flex-col justify-center gap-3.5 sm:flex-row">
               <Link
                 href="/onboarding"
-                className="inline-flex min-h-13 items-center justify-center gap-2 rounded-full bg-orange px-8 text-base font-bold text-white shadow-[0_14px_30px_-10px_rgba(244,122,56,0.65)] transition-all hover:-translate-y-0.5 hover:bg-orange-hover"
+                className="inline-flex min-h-13 items-center justify-center gap-2 rounded-full bg-orange px-8 text-base font-bold text-navy shadow-[0_14px_30px_-10px_rgba(250,204,21,0.65)] transition-all hover:-translate-y-0.5 hover:bg-orange-hover"
               >
                 <span>صايب بطاقة محلك</span>
                 <ArrowLeft className="h-4 w-4" />

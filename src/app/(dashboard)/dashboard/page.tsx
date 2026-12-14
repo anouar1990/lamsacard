@@ -49,7 +49,7 @@ export default async function DashboardOverviewPage() {
 
         <Link
           href="/dashboard/scanner"
-          className="inline-flex min-h-11 items-center gap-2 rounded-full bg-orange px-5 text-sm font-bold text-white shadow-sm hover:bg-orange-hover"
+          className="inline-flex min-h-11 items-center gap-2 rounded-full bg-orange px-5 text-sm font-bold text-navy shadow-sm hover:bg-orange-hover"
         >
           <QrCode className="h-4 w-4" />
           <span>افتح سكانير QR</span>
@@ -72,7 +72,7 @@ export default async function DashboardOverviewPage() {
             >
               <div className="flex items-center justify-between">
                 <p className="text-xs font-semibold text-muted">{kpi.label}</p>
-                <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-cream text-orange">
+                <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-navy text-orange">
                   <Icon className="h-4 w-4" />
                 </span>
               </div>
@@ -86,7 +86,7 @@ export default async function DashboardOverviewPage() {
       <div className="rounded-3xl border border-line bg-surface p-6">
         <div className="flex items-center justify-between">
           <h2 className="text-base font-bold text-navy">آخر عمليات الوفاء</h2>
-          <Link href="/dashboard/customers" className="text-xs font-bold text-orange hover:underline">
+          <Link href="/dashboard/customers" className="text-xs font-bold text-navy underline decoration-orange decoration-2 underline-offset-4 hover:text-success">
             عرض جميع الزبناء
           </Link>
         </div>

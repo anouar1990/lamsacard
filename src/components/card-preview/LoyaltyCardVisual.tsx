@@ -98,7 +98,7 @@ export function LoyaltyCardVisual({
 
   return (
     <div
-      className={`overflow-hidden rounded-[26px] border border-line bg-surface shadow-[0_20px_50px_-24px_rgba(23,36,59,0.28)] ${className}`}
+      className={`overflow-hidden rounded-[26px] border border-line bg-surface shadow-[0_20px_50px_-24px_rgba(11,11,13,0.3)] ${className}`}
     >
       {/* Top branded pass header */}
       <div
@@ -123,7 +123,7 @@ export function LoyaltyCardVisual({
           </div>
 
           <span
-            className="inline-flex shrink-0 items-center gap-1 rounded-full px-2.5 py-1 text-[11px] font-semibold text-white"
+            className="inline-flex shrink-0 items-center gap-1 rounded-full px-2.5 py-1 text-[11px] font-bold text-[#0B0B0D]"
             style={{ backgroundColor: card.accentColor }}
           >
             {card.type === "stamps"
@@ -161,7 +161,7 @@ export function LoyaltyCardVisual({
                       key={idx}
                       className={`flex aspect-square items-center justify-center rounded-xl border transition-transform duration-200 ${
                         isFilled
-                          ? "border-transparent text-white shadow-sm"
+                          ? "border-transparent text-[#0B0B0D] shadow-sm"
                           : "border-dashed border-white/25 bg-white/5 text-white/40"
                       }`}
                       style={
@@ -243,11 +243,11 @@ export function LoyaltyCardVisual({
                   </div>
                 </div>
                 <span
-                  className="rounded-xl px-2.5 py-1.5 text-center text-xs font-bold text-white"
+                  className="rounded-xl px-2.5 py-1.5 text-center text-xs font-bold text-[#0B0B0D]"
                   style={{ backgroundColor: card.accentColor }}
                 >
                   <span className="font-num">{cashbackPercent}%</span>
-                  <span className="block text-[10px] font-normal text-white/90">
+                  <span className="block text-[10px] font-semibold text-[#0B0B0D]/80">
                     على كل شراء
                   </span>
                 </span>
@@ -282,8 +282,8 @@ export function LoyaltyCardVisual({
             <QRCodeSVG
               value={card.qrValue}
               size={compact ? 62 : 74}
-              bgColor="#F8F9FC"
-              fgColor="#17243B"
+              bgColor="#F7F7F5"
+              fgColor="#0B0B0D"
               level="M"
               title={`رمز QR لبطاقة ${card.businessName}`}
             />

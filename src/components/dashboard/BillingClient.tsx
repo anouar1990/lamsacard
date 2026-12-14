@@ -138,7 +138,7 @@ export function BillingClient({
                 onClick={() => handleSelectPlan(plan.code)}
                 className={`mt-6 inline-flex min-h-11 w-full cursor-pointer items-center justify-center gap-1.5 rounded-full text-xs font-bold ${
                   isCurrent
-                    ? "bg-orange text-white hover:bg-orange-hover"
+                    ? "bg-orange text-navy hover:bg-orange-hover"
                     : "bg-navy text-white hover:bg-navy-light"
                 }`}
               >

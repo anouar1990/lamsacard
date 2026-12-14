@@ -14,12 +14,12 @@ export function PricingSection() {
       className="relative scroll-mt-24 overflow-hidden bg-canvas py-20 sm:py-24"
     >
       <div
-        className="pointer-events-none absolute start-1/2 top-1/2 h-[480px] w-[780px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(circle_at_center,rgba(244,122,56,0.14),transparent_68%)] blur-2xl"
+        className="pointer-events-none absolute start-1/2 top-1/2 h-[480px] w-[780px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(circle_at_center,rgba(250,204,21,0.14),transparent_68%)] blur-2xl"
         aria-hidden="true"
       />
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-2xl text-center">
-          <span className="inline-block rounded-full border border-orange/25 bg-cream px-4 py-1 text-xs font-bold text-orange">
+          <span className="inline-block rounded-full border border-orange/25 bg-navy px-4 py-1 text-xs font-bold text-orange">
             أثمنة واضحة وشفافة
           </span>
           <h2 className="mt-3 text-3xl font-bold text-navy sm:text-4xl">
@@ -52,7 +52,7 @@ export function PricingSection() {
               }`}
             >
               <span>أداء سنوي</span>
-              <span className="rounded-full bg-orange px-2.5 py-0.5 text-[11px] text-white">
+              <span className="rounded-full bg-orange px-2.5 py-0.5 text-[11px] text-navy">
                 شهرين فابور
               </span>
             </button>
@@ -71,7 +71,7 @@ export function PricingSection() {
                 key={plan.code}
                 className={`relative flex flex-col justify-between rounded-[28px] p-7 transition-transform ${
                   plan.highlighted
-                    ? "border border-orange/60 bg-navy/95 text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.22),0_32px_70px_-22px_rgba(23,36,59,0.5)] ring-2 ring-orange/70 backdrop-blur-2xl lg:-translate-y-2"
+                    ? "border border-orange/60 bg-navy/95 text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.22),0_32px_70px_-22px_rgba(11,11,13,0.5)] ring-2 ring-orange/70 backdrop-blur-2xl lg:-translate-y-2"
                     : "glass-light text-navy"
                 }`}
               >
@@ -79,7 +79,7 @@ export function PricingSection() {
                   <div className="flex items-center justify-between gap-2">
                     <h3 className="font-num text-lg font-bold">{plan.name}</h3>
                     {plan.badge ? (
-                      <span className="rounded-full bg-orange px-3 py-1 text-xs font-bold text-white">
+                      <span className="rounded-full bg-orange px-3 py-1 text-xs font-bold text-navy">
                         {plan.badge}
                       </span>
                     ) : null}
@@ -149,7 +149,7 @@ export function PricingSection() {
                   href={`/onboarding?plan=${plan.code}`}
                   className={`mt-8 flex min-h-12 items-center justify-center rounded-full px-5 text-sm font-bold transition-all ${
                     plan.highlighted
-                      ? "bg-orange text-white shadow-[0_12px_26px_-8px_rgba(244,122,56,0.65)] hover:-translate-y-0.5 hover:bg-orange-hover"
+                      ? "bg-orange text-navy shadow-[0_12px_26px_-8px_rgba(250,204,21,0.65)] hover:-translate-y-0.5 hover:bg-orange-hover"
                       : "bg-navy text-white hover:bg-navy-light"
                   }`}
                 >

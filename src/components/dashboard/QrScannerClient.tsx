@@ -203,7 +203,7 @@ export function QrScannerClient({ businessId }: { businessId: string }) {
           <button
             type="submit"
             disabled={busy}
-            className="inline-flex min-h-11 shrink-0 cursor-pointer items-center gap-1.5 rounded-xl bg-orange px-4 text-xs font-bold text-white hover:bg-orange-hover"
+            className="inline-flex min-h-11 shrink-0 cursor-pointer items-center gap-1.5 rounded-xl bg-orange px-4 text-xs font-bold text-navy hover:bg-orange-hover"
           >
             <Search className="h-4 w-4" />
             <span>بحث</span>
@@ -308,7 +308,7 @@ export function QrScannerClient({ businessId }: { businessId: string }) {
                         : "cashback_earn"
                   )
                 }
-                className="inline-flex min-h-11 cursor-pointer items-center justify-center gap-1.5 rounded-full bg-orange px-4 text-xs font-bold text-white hover:bg-orange-hover disabled:opacity-55"
+                className="inline-flex min-h-11 cursor-pointer items-center justify-center gap-1.5 rounded-full bg-orange px-4 text-xs font-bold text-navy hover:bg-orange-hover disabled:opacity-55"
               >
                 {busy ? <Loader2 className="h-4 w-4 animate-spin" /> : <Plus className="h-4 w-4" />}
                 <span>

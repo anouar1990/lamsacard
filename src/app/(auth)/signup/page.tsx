@@ -136,7 +136,7 @@ export default function SignupPage() {
           <button
             type="submit"
             disabled={loading}
-            className="inline-flex min-h-12 w-full cursor-pointer items-center justify-center gap-2 rounded-full bg-orange px-5 text-sm font-bold text-white shadow-sm transition-colors hover:bg-orange-hover disabled:opacity-60"
+            className="inline-flex min-h-12 w-full cursor-pointer items-center justify-center gap-2 rounded-full bg-orange px-5 text-sm font-bold text-navy shadow-sm transition-colors hover:bg-orange-hover disabled:opacity-60"
           >
             {loading ? <Loader2 className="h-4 w-4 animate-spin" /> : <UserPlus className="h-4 w-4" />}
             <span>{loading ? "جاري إنشاء الحساب..." : "إنشاء الحساب والمتابعة"}</span>
@@ -145,7 +145,7 @@ export default function SignupPage() {
 
         <p className="mt-6 text-center text-xs text-muted">
           عندك حساب ديجا؟{" "}
-          <Link href="/login" className="font-bold text-orange hover:underline">
+          <Link href="/login" className="font-bold text-navy underline decoration-orange decoration-2 underline-offset-4 hover:text-success">
             تسجيل الدخول
           </Link>
         </p>

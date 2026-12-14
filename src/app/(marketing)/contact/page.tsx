@@ -21,7 +21,7 @@ export default function ContactPage() {
       <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
         <div className="grid gap-8 lg:grid-cols-12">
           <div className="lg:col-span-5">
-            <span className="inline-block rounded-full bg-cream px-3.5 py-1 text-xs font-bold text-orange">
+            <span className="inline-block rounded-full bg-navy px-3.5 py-1 text-xs font-bold text-orange">
               تواصل معنا
             </span>
             <h1 className="mt-3 text-3xl font-bold text-navy">
@@ -165,7 +165,7 @@ export default function ContactPage() {
 
                   <button
                     type="submit"
-                    className="inline-flex min-h-12 w-full cursor-pointer items-center justify-center gap-2 rounded-2xl bg-orange px-6 text-sm font-bold text-white transition-colors hover:bg-orange-hover"
+                    className="inline-flex min-h-12 w-full cursor-pointer items-center justify-center gap-2 rounded-2xl bg-orange px-6 text-sm font-bold text-navy transition-colors hover:bg-orange-hover"
                   >
                     <Send className="h-4 w-4" />
                     <span>إرسال الطلب</span>

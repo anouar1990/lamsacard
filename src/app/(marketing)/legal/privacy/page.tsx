@@ -12,7 +12,7 @@ export default function PrivacyPage() {
     <section className="py-16 sm:py-20">
       <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
         <div className="rounded-3xl border border-line bg-surface p-7 sm:p-10">
-          <span className="inline-block rounded-full bg-cream px-3 py-1 text-xs font-bold text-orange">
+          <span className="inline-block rounded-full bg-navy px-3 py-1 text-xs font-bold text-orange">
             الخصوصية والامتثال القانوني
           </span>
           <h1 className="mt-3 text-3xl font-bold text-navy">

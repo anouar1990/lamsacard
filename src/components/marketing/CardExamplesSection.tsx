@@ -26,7 +26,7 @@ export function CardExamplesSection() {
     <section className="relative overflow-hidden bg-navy py-20 text-white sm:py-28">
       {/* Subtle warm-orange ambient glow behind center card */}
       <div
-        className="pointer-events-none absolute inset-x-0 top-1/2 h-[420px] -translate-y-1/2 bg-[radial-gradient(ellipse_at_center,rgba(244,122,56,0.2),transparent_65%)]"
+        className="pointer-events-none absolute inset-x-0 top-1/2 h-[420px] -translate-y-1/2 bg-[radial-gradient(ellipse_at_center,rgba(250,204,21,0.2),transparent_65%)]"
         aria-hidden="true"
       />
 
@@ -66,7 +66,7 @@ export function CardExamplesSection() {
                 onClick={() => setFilter(item.id)}
                 className={`min-h-9 cursor-pointer rounded-full px-4 text-xs font-bold transition-colors ${
                   filter === item.id
-                    ? "bg-orange text-white shadow-sm"
+                    ? "bg-orange text-navy shadow-sm"
                     : "text-white/75 hover:text-white"
                 }`}
               >

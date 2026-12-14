@@ -22,11 +22,11 @@ import { INDUSTRIES, getIndustryBySlug } from "@/data/industries";
 import { createClient } from "@/lib/supabase/client";
 
 const BRAND_COLORS = [
-  { label: "أزرق لمسة", hex: "#17243B" },
-  { label: "فحمي أنيق", hex: "#1E293B" },
-  { label: "بني قهوة", hex: "#2C221E" },
+  { label: "أسود لمسة", hex: "#0B0B0D" },
+  { label: "فحمي أنيق", hex: "#18181B" },
+  { label: "بني قهوة", hex: "#1C1917" },
   { label: "أخضر زمردي", hex: "#134E4A" },
-  { label: "بنفسجي داكن", hex: "#231F3A" },
+  { label: "رمادي فحمي", hex: "#141417" },
 ];
 
 function slugify(input: string) {
@@ -131,7 +131,7 @@ function OnboardingWizardInner() {
         p_category: categorySlug,
         p_city: city.trim(),
         p_primary_color: primaryColor,
-        p_accent_color: "#F47A38",
+        p_accent_color: "#FACC15",
         p_program_type: programType,
         p_program_name: `برنامج وفاء ${businessName.trim()}`,
         p_reward_title: rewardTitle.trim(),
@@ -176,14 +176,14 @@ function OnboardingWizardInner() {
           </p>
 
           <div className="mx-auto mt-7 flex w-fit flex-col items-center rounded-3xl border border-line bg-surface p-6 shadow-sm">
-            <QRCodeSVG value={joinUrl} size={190} fgColor="#17243B" bgColor="#FFFFFF" level="M" />
+            <QRCodeSVG value={joinUrl} size={190} fgColor="#0B0B0D" bgColor="#FFFFFF" level="M" />
             <p className="font-num mt-3 text-xs font-semibold text-muted">{joinUrl}</p>
           </div>
 
           <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
             <Link
               href="/dashboard"
-              className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-orange px-7 text-sm font-bold text-white shadow-sm hover:bg-orange-hover"
+              className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-orange px-7 text-sm font-bold text-navy shadow-sm hover:bg-orange-hover"
             >
               <span>افتح لوحة تحكم محلك</span>
               <ArrowLeft className="h-4 w-4" />
@@ -234,7 +234,7 @@ function OnboardingWizardInner() {
             <div className="flex shrink-0 gap-2">
               <Link
                 href="/signup"
-                className="rounded-full bg-orange px-4 py-2 text-xs font-bold text-white hover:bg-orange-hover"
+                className="rounded-full bg-orange px-4 py-2 text-xs font-bold text-navy hover:bg-orange-hover"
               >
                 إنشاء حساب مجاني
               </Link>
@@ -255,7 +255,7 @@ function OnboardingWizardInner() {
             className="glass-light space-y-6 rounded-[28px] p-6 lg:col-span-7"
           >
             <div>
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-cream px-3 py-1 text-xs font-bold text-orange">
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-navy px-3 py-1 text-xs font-bold text-orange">
                 <Sparkles className="h-3.5 w-3.5" />
                 <span>إعداد سريع فأقل من 5 دقائق · تجربة 14 يوم مجانية</span>
               </span>
@@ -508,7 +508,7 @@ function OnboardingWizardInner() {
             <button
               type="submit"
               disabled={submitting || !userEmail}
-              className="inline-flex min-h-13 w-full cursor-pointer items-center justify-center gap-2 rounded-full bg-orange px-6 text-sm font-bold text-white shadow-md transition-colors hover:bg-orange-hover disabled:cursor-not-allowed disabled:opacity-55"
+              className="inline-flex min-h-13 w-full cursor-pointer items-center justify-center gap-2 rounded-full bg-orange px-6 text-sm font-bold text-navy shadow-md transition-colors hover:bg-orange-hover disabled:cursor-not-allowed disabled:opacity-55"
             >
               {submitting ? (
                 <Loader2 className="h-4 w-4 animate-spin" />

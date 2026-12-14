@@ -42,12 +42,12 @@ export function HowItWorksSection() {
       className="relative scroll-mt-24 overflow-hidden bg-surface py-20 sm:py-24"
     >
       <div
-        className="pointer-events-none absolute start-1/2 top-24 h-[380px] w-[720px] -translate-x-1/2 rounded-full bg-[radial-gradient(circle_at_center,rgba(244,122,56,0.11),transparent_70%)] blur-2xl"
+        className="pointer-events-none absolute start-1/2 top-24 h-[380px] w-[720px] -translate-x-1/2 rounded-full bg-[radial-gradient(circle_at_center,rgba(250,204,21,0.11),transparent_70%)] blur-2xl"
         aria-hidden="true"
       />
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-2xl text-center">
-          <span className="inline-block rounded-full border border-orange/25 bg-cream px-4 py-1 text-xs font-bold text-orange">
+          <span className="inline-block rounded-full border border-orange/25 bg-navy px-4 py-1 text-xs font-bold text-orange">
             ببساطة وسرعة
           </span>
           <h2 className="mt-3 text-3xl font-bold text-navy sm:text-4xl">

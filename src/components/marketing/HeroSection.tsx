@@ -33,8 +33,8 @@ const BASE_CARDS: Record<LoyaltyProgramType, LoyaltyCardConfig> = {
     customerName: "أمين بنعلي",
     type: "stamps",
     icon: "coffee",
-    primaryColor: "#17243B",
-    accentColor: "#F47A38",
+    primaryColor: "#0B0B0D",
+    accentColor: "#FACC15",
     qrValue: "https://lamsacard.ma/c/demo-stamps",
     rewardTitle: "القهوة التاسعة فابور",
     ruleSummary: "8 طوابع = قهوة مجانية",
@@ -49,8 +49,8 @@ const BASE_CARDS: Record<LoyaltyProgramType, LoyaltyCardConfig> = {
     customerName: "سلمى العمراني",
     type: "points",
     icon: "utensils",
-    primaryColor: "#17243B",
-    accentColor: "#F47A38",
+    primaryColor: "#0B0B0D",
+    accentColor: "#FACC15",
     qrValue: "https://lamsacard.ma/c/demo-points",
     rewardTitle: "وجبة مجانية عند 500 نقطة",
     ruleSummary: "كل 10 دراهم = 1 نقطة",
@@ -66,8 +66,8 @@ const BASE_CARDS: Record<LoyaltyProgramType, LoyaltyCardConfig> = {
     customerName: "نادية الفاسي",
     type: "cashback",
     icon: "sparkles",
-    primaryColor: "#17243B",
-    accentColor: "#249B72",
+    primaryColor: "#0B0B0D",
+    accentColor: "#FACC15",
     qrValue: "https://lamsacard.ma/c/demo-cashback",
     rewardTitle: "رصيد يتصرف فالزيارة الجاية",
     ruleSummary: "5% كاشباك على كل عملية",
@@ -113,15 +113,15 @@ export function HeroSection() {
     <section className="relative -mt-16 overflow-hidden bg-gradient-to-b from-cream via-cream/65 to-canvas pb-20 pt-28 sm:pb-28 sm:pt-32">
       {/* Ambient light pools behind glass surfaces */}
       <div
-        className="pointer-events-none absolute -top-24 start-1/2 h-[580px] w-[860px] -translate-x-1/2 rounded-full bg-[radial-gradient(circle_at_center,rgba(244,122,56,0.20),transparent_65%)] blur-2xl"
+        className="pointer-events-none absolute -top-24 start-1/2 h-[580px] w-[860px] -translate-x-1/2 rounded-full bg-[radial-gradient(circle_at_center,rgba(250,204,21,0.20),transparent_65%)] blur-2xl"
         aria-hidden="true"
       />
       <div
-        className="pointer-events-none absolute bottom-0 -start-24 h-[420px] w-[420px] rounded-full bg-[radial-gradient(circle_at_center,rgba(23,36,59,0.11),transparent_68%)] blur-2xl"
+        className="pointer-events-none absolute bottom-0 -start-24 h-[420px] w-[420px] rounded-full bg-[radial-gradient(circle_at_center,rgba(11,11,13,0.11),transparent_68%)] blur-2xl"
         aria-hidden="true"
       />
       <div
-        className="pointer-events-none absolute top-24 -end-20 h-[360px] w-[360px] rounded-full bg-[radial-gradient(circle_at_center,rgba(36,155,114,0.10),transparent_68%)] blur-2xl"
+        className="pointer-events-none absolute top-24 -end-20 h-[360px] w-[360px] rounded-full bg-[radial-gradient(circle_at_center,rgba(250,204,21,0.10),transparent_68%)] blur-2xl"
         aria-hidden="true"
       />
 
@@ -147,7 +147,7 @@ export function HeroSection() {
             <div className="mt-8 flex flex-col gap-3.5 sm:flex-row sm:items-center">
               <Link
                 href="/onboarding"
-                className="inline-flex min-h-13 items-center justify-center gap-2 rounded-full bg-orange px-8 text-base font-bold text-white shadow-[0_14px_30px_-10px_rgba(244,122,56,0.65)] transition-all hover:-translate-y-0.5 hover:bg-orange-hover"
+                className="inline-flex min-h-13 items-center justify-center gap-2 rounded-full bg-orange px-8 text-base font-bold text-navy shadow-[0_14px_30px_-10px_rgba(250,204,21,0.65)] transition-all hover:-translate-y-0.5 hover:bg-orange-hover"
               >
                 <span>صايب بطاقة محلك</span>
                 <ArrowLeft className="h-4 w-4" />
@@ -223,7 +223,7 @@ export function HeroSection() {
             <div className="relative mx-auto flex max-w-[460px] items-center justify-center py-2">
               {/* Fanned Left Ghost Card (Desktop) */}
               <div
-                className="pointer-events-none absolute -start-2 top-16 hidden h-[340px] w-[220px] -rotate-6 rounded-[32px] border border-white/20 bg-[#231F3A] p-5 text-white/80 shadow-xl sm:block"
+                className="pointer-events-none absolute -start-2 top-16 hidden h-[340px] w-[220px] -rotate-6 rounded-[32px] border border-white/20 bg-[#141417] p-5 text-white/80 shadow-xl sm:block"
                 aria-hidden="true"
               >
                 <span className="inline-block rounded-full bg-orange/25 px-2.5 py-1 text-[10px] font-bold text-cream">
@@ -239,7 +239,7 @@ export function HeroSection() {
 
               {/* Fanned Right Ghost Card (Desktop) */}
               <div
-                className="pointer-events-none absolute -end-2 top-20 hidden h-[340px] w-[220px] rotate-6 rounded-[32px] border border-white/20 bg-[#2C221E] p-5 text-white/80 shadow-xl sm:block"
+                className="pointer-events-none absolute -end-2 top-20 hidden h-[340px] w-[220px] rotate-6 rounded-[32px] border border-white/20 bg-[#1C1917] p-5 text-white/80 shadow-xl sm:block"
                 aria-hidden="true"
               >
                 <span className="inline-block rounded-full bg-success/30 px-2.5 py-1 text-[10px] font-bold text-cream">
@@ -260,7 +260,7 @@ export function HeroSection() {
               </div>
 
               {/* iPhone 16 Pro Hardware Frame */}
-              <div className="relative z-10 w-full max-w-[336px] rounded-[48px] bg-[#141B29] p-2.5 shadow-[0_34px_75px_-20px_rgba(23,36,59,0.5)] ring-1 ring-white/15">
+              <div className="relative z-10 w-full max-w-[336px] rounded-[48px] bg-[#09090B] p-2.5 shadow-[0_34px_75px_-20px_rgba(11,11,13,0.5)] ring-1 ring-white/15">
                 <div className="overflow-hidden rounded-[38px] bg-canvas">
                   {/* iOS Status Bar + Dynamic Island */}
                   <div className="flex items-center justify-between bg-surface px-5 pb-2 pt-3">
@@ -289,7 +289,7 @@ export function HeroSection() {
                       <button
                         type="button"
                         onClick={handleSimulateVisit}
-                        className="inline-flex min-h-10 flex-1 cursor-pointer items-center justify-center gap-1.5 rounded-xl bg-orange px-3 text-xs font-bold text-white transition-colors hover:bg-orange-hover"
+                        className="inline-flex min-h-10 flex-1 cursor-pointer items-center justify-center gap-1.5 rounded-xl bg-orange px-3 text-xs font-bold text-navy transition-colors hover:bg-orange-hover"
                       >
                         <Plus className="h-4 w-4" />
                         <span>

@@ -111,7 +111,7 @@ export function Footer() {
                 <span>اللغة</span>
               </div>
               <div className="mt-2.5 flex flex-wrap gap-1.5 text-xs">
-                <span className="rounded-lg bg-orange px-2.5 py-1 font-semibold text-white">
+                <span className="rounded-lg bg-orange px-2.5 py-1 font-semibold text-navy">
                   الدارجة المغربية
                 </span>
                 <span className="rounded-lg border border-white/15 px-2.5 py-1 text-white/60">

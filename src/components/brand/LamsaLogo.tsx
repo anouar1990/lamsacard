@@ -40,7 +40,7 @@ export function LamsaLogo({
           width="40"
           height="36"
           rx="11"
-          fill={isLight ? "#FFFFFF" : "#17243B"}
+          fill={isLight ? "#FFFFFF" : "#0B0B0D"}
         />
         {/* Subtle inner architectural Kufi frame line */}
         <rect
@@ -49,25 +49,25 @@ export function LamsaLogo({
           width="31"
           height="27"
           rx="7.5"
-          stroke={isLight ? "#17243B" : "#FFFFFF"}
+          stroke={isLight ? "#0B0B0D" : "#FFFFFF"}
           strokeOpacity={isLight ? "0.14" : "0.16"}
           strokeWidth="1.5"
         />
         {/* Geometric Kufi "Lamsa" card bar */}
         <path
           d="M12.5 29.5H24.5C26.1569 29.5 27.5 28.1569 27.5 26.5V22.5"
-          stroke={isLight ? "#17243B" : "#FFF9F1"}
+          stroke={isLight ? "#0B0B0D" : "#FEFCE8"}
           strokeWidth="3"
           strokeLinecap="round"
         />
-        {/* Warm orange touch / stamp pulse */}
-        <circle cx="29.5" cy="15.5" r="5" fill="#F47A38" />
+        {/* Electric Yellow touch / stamp pulse */}
+        <circle cx="29.5" cy="15.5" r="5" fill="#FACC15" />
         <circle
           cx="29.5"
           cy="15.5"
           r="8.25"
-          stroke="#F47A38"
-          strokeOpacity="0.35"
+          stroke="#FACC15"
+          strokeOpacity="0.45"
           strokeWidth="1.5"
         />
         {/* Secondary mini stamp dots */}
@@ -75,14 +75,14 @@ export function LamsaLogo({
           cx="14"
           cy="16"
           r="2"
-          fill={isLight ? "#17243B" : "#FFF9F1"}
+          fill={isLight ? "#0B0B0D" : "#FEFCE8"}
           fillOpacity="0.7"
         />
         <circle
           cx="19.5"
           cy="16"
           r="2"
-          fill={isLight ? "#17243B" : "#FFF9F1"}
+          fill={isLight ? "#0B0B0D" : "#FEFCE8"}
           fillOpacity="0.4"
         />
       </svg>

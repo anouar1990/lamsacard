@@ -38,7 +38,7 @@ export function FaqSection() {
     <section id="faq" className="scroll-mt-24 bg-surface py-20 sm:py-24">
       <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
         <div className="text-center">
-          <span className="inline-block rounded-full bg-cream px-3.5 py-1 text-xs font-bold text-orange">
+          <span className="inline-block rounded-full bg-navy px-3.5 py-1 text-xs font-bold text-orange">
             الأسئلة الشائعة
           </span>
           <h2 className="mt-3 text-3xl font-bold text-navy sm:text-4xl">

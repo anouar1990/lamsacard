@@ -99,7 +99,7 @@ export function Navbar() {
           </Link>
           <Link
             href="/onboarding"
-            className="inline-flex min-h-10 items-center justify-center rounded-full bg-orange px-5 text-sm font-bold text-white shadow-[0_10px_24px_-8px_rgba(244,122,56,0.6)] transition-all hover:-translate-y-0.5 hover:bg-orange-hover"
+            className="inline-flex min-h-10 items-center justify-center rounded-full bg-orange px-5 text-sm font-bold text-navy shadow-[0_10px_24px_-8px_rgba(250,204,21,0.6)] transition-all hover:-translate-y-0.5 hover:bg-orange-hover"
           >
             صايب بطاقة محلك
           </Link>
@@ -152,7 +152,7 @@ export function Navbar() {
               <Link
                 href="/onboarding"
                 onClick={() => setMobileOpen(false)}
-                className="flex min-h-12 items-center justify-center rounded-full bg-orange px-5 text-sm font-bold text-white transition-colors hover:bg-orange-hover"
+                className="flex min-h-12 items-center justify-center rounded-full bg-orange px-5 text-sm font-bold text-navy transition-colors hover:bg-orange-hover"
               >
                 صايب بطاقة محلك
               </Link>

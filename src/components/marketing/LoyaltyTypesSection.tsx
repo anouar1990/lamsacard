@@ -51,7 +51,7 @@ export function LoyaltyTypesSection() {
     <section id="programs" className="scroll-mt-20 py-20 sm:py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-2xl text-center">
-          <span className="inline-block rounded-full bg-cream px-3.5 py-1 text-xs font-bold text-orange">
+          <span className="inline-block rounded-full bg-navy px-3.5 py-1 text-xs font-bold text-orange">
             محرك وفاء حقيقي
           </span>
           <h2 className="mt-3 text-3xl font-bold text-navy sm:text-4xl">

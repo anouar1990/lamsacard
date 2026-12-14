@@ -91,7 +91,7 @@ export function MarketingClient({
               className={`rounded-full px-2.5 py-0.5 text-[11px] font-bold ${
                 whatsappConfigured
                   ? "bg-success/15 text-success"
-                  : "bg-cream text-orange"
+                  : "bg-navy text-orange"
               }`}
             >
               {whatsappConfigured ? "مربوط ومفعّل" : "بانتظار مفاتيح Meta"}

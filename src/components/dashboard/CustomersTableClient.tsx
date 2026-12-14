@@ -88,7 +88,7 @@ export function CustomersTableClient({ customers }: { customers: CustomerRow[] }
           <button
             type="button"
             onClick={handleExportCsv}
-            className="inline-flex min-h-9 cursor-pointer items-center gap-1.5 rounded-full bg-orange px-4 text-xs font-bold text-white hover:bg-orange-hover"
+            className="inline-flex min-h-9 cursor-pointer items-center gap-1.5 rounded-full bg-orange px-4 text-xs font-bold text-navy hover:bg-orange-hover"
           >
             <Download className="h-3.5 w-3.5" />
             <span>تصدير CSV</span>

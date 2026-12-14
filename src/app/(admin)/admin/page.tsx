@@ -59,7 +59,7 @@ export default async function SuperAdminPage() {
         <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
           <div className="flex items-center gap-3">
             <LamsaLogo variant="light" size="sm" showSubtitle={false} />
-            <span className="rounded-full bg-orange px-2.5 py-0.5 text-[11px] font-bold text-white">
+            <span className="rounded-full bg-orange px-2.5 py-0.5 text-[11px] font-bold text-navy">
               SUPER ADMIN
             </span>
           </div>

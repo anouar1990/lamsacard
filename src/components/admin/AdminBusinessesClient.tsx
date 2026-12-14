@@ -113,7 +113,7 @@ export function AdminBusinessesClient({
                         className={`rounded-full px-2.5 py-0.5 font-bold ${
                           biz.subscription_status === "active"
                             ? "bg-success/15 text-success"
-                            : "bg-cream text-orange"
+                            : "bg-navy text-orange"
                         }`}
                       >
                         {biz.subscription_status ?? "trialing"}

@@ -49,7 +49,7 @@ export default async function DashboardProgramsPage() {
               className="rounded-3xl border border-line bg-surface p-6 shadow-2xs"
             >
               <div className="flex items-center justify-between gap-2">
-                <span className="rounded-full bg-cream px-3 py-1 text-xs font-bold text-orange">
+                <span className="rounded-full bg-navy px-3 py-1 text-xs font-bold text-orange">
                   {TYPE_AR[prog.type] ?? prog.type}
                 </span>
                 <span

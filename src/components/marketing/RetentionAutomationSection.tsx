@@ -60,7 +60,7 @@ export function RetentionAutomationSection() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid items-center gap-8 lg:grid-cols-12">
           <div className="lg:col-span-7">
-            <span className="inline-block rounded-full bg-cream px-3.5 py-1 text-xs font-bold text-orange">
+            <span className="inline-block rounded-full bg-navy px-3.5 py-1 text-xs font-bold text-orange">
               أتمتة إرجاع الزبناء
             </span>
             <h2 className="mt-3 text-3xl font-bold text-navy sm:text-4xl">

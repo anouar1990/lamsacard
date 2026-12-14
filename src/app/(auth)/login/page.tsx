@@ -104,7 +104,7 @@ export default function LoginPage() {
           <button
             type="submit"
             disabled={loading}
-            className="inline-flex min-h-12 w-full cursor-pointer items-center justify-center gap-2 rounded-full bg-orange px-5 text-sm font-bold text-white shadow-sm transition-colors hover:bg-orange-hover disabled:opacity-60"
+            className="inline-flex min-h-12 w-full cursor-pointer items-center justify-center gap-2 rounded-full bg-orange px-5 text-sm font-bold text-navy shadow-sm transition-colors hover:bg-orange-hover disabled:opacity-60"
           >
             {loading ? <Loader2 className="h-4 w-4 animate-spin" /> : <LogIn className="h-4 w-4" />}
             <span>{loading ? "جاري الدخول..." : "دخول للوحة التحكم"}</span>
@@ -113,7 +113,7 @@ export default function LoginPage() {
 
         <p className="mt-6 text-center text-xs text-muted">
           مازال ما عندكش حساب؟{" "}
-          <Link href="/signup" className="font-bold text-orange hover:underline">
+          <Link href="/signup" className="font-bold text-navy underline decoration-orange decoration-2 underline-offset-4 hover:text-success">
             صايب حساب لمحلك دابا
           </Link>
         </p>

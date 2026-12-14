@@ -46,12 +46,12 @@ export function DashboardPreviewSection() {
   return (
     <section className="relative overflow-hidden bg-cream py-20 sm:py-24">
       <div
-        className="pointer-events-none absolute start-1/2 top-1/2 h-[460px] w-[780px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(circle_at_center,rgba(244,122,56,0.15),transparent_68%)] blur-2xl"
+        className="pointer-events-none absolute start-1/2 top-1/2 h-[460px] w-[780px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(circle_at_center,rgba(250,204,21,0.15),transparent_68%)] blur-2xl"
         aria-hidden="true"
       />
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-2xl text-center">
-          <span className="inline-block rounded-full border border-orange/25 bg-surface px-4 py-1 text-xs font-bold text-orange">
+          <span className="inline-block rounded-full border border-orange/25 bg-navy px-4 py-1 text-xs font-bold text-orange">
             معاينة واجهة لوحة القيادة
           </span>
           <h2 className="mt-3 text-3xl font-bold text-navy sm:text-4xl">
@@ -63,7 +63,7 @@ export function DashboardPreviewSection() {
           </p>
         </div>
 
-        <div className="glass-light mt-10 overflow-hidden rounded-[32px] p-2 shadow-[0_28px_70px_-24px_rgba(23,36,59,0.24)]">
+        <div className="glass-light mt-10 overflow-hidden rounded-[32px] p-2 shadow-[0_28px_70px_-24px_rgba(11,11,13,0.24)]">
           <div className="overflow-hidden rounded-[24px] border border-line bg-canvas/90">
           {/* Top app bar */}
           <div className="flex flex-wrap items-center justify-between gap-3 border-b border-line bg-navy px-5 py-4 text-white">
@@ -102,7 +102,7 @@ export function DashboardPreviewSection() {
                     onClick={() => setTab(item.id)}
                     className={`inline-flex min-h-9 cursor-pointer items-center gap-1.5 rounded-xl px-3.5 text-xs font-bold transition-colors ${
                       active
-                        ? "bg-orange text-white"
+                        ? "bg-orange text-navy"
                         : "bg-white/10 text-white/80 hover:bg-white/15"
                     }`}
                   >
@@ -162,7 +162,7 @@ export function DashboardPreviewSection() {
                             className="w-full rounded-lg bg-navy transition-all"
                             style={{
                               height: `${bar.pct}%`,
-                              backgroundColor: bar.pct > 80 ? "#F47A38" : "#17243B",
+                              backgroundColor: bar.pct > 80 ? "#FACC15" : "#0B0B0D",
                             }}
                           />
                         </div>
@@ -205,7 +205,7 @@ export function DashboardPreviewSection() {
                   </div>
 
                   <div className="mt-5 grid grid-cols-2 gap-3">
-                    <div className="flex items-center justify-center gap-1.5 rounded-xl bg-orange px-4 py-3 text-xs font-bold text-white">
+                    <div className="flex items-center justify-center gap-1.5 rounded-xl bg-orange px-4 py-3 text-xs font-bold text-navy">
                       <Check className="h-4 w-4" />
                       <span>إضافة طابع (+1)</span>
                     </div>

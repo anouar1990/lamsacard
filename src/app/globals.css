@@ -1,17 +1,17 @@
 @import "tailwindcss";
 
 :root {
-  --brand-navy: #17243b;
-  --brand-navy-light: #223454;
-  --brand-orange: #f47a38;
-  --brand-orange-hover: #de6625;
-  --brand-cream: #fff9f1;
-  --brand-bg: #f8f9fc;
+  --brand-navy: #0b0b0d;
+  --brand-navy-light: #1c1c21;
+  --brand-orange: #facc15;
+  --brand-orange-hover: #eab308;
+  --brand-cream: #fefce8;
+  --brand-bg: #f7f7f5;
   --brand-surface: #ffffff;
-  --brand-success: #249b72;
-  --brand-ink: #0f172a;
-  --brand-muted: #526075;
-  --brand-border: #e2e8f0;
+  --brand-success: #ca8a04;
+  --brand-ink: #0b0b0d;
+  --brand-muted: #52525b;
+  --brand-border: #e4e4e7;
 }
 
 @theme inline {
@@ -61,35 +61,35 @@ h1, h2, h3, h4, h5, h6, p, a, button, span, li, label, input, textarea {
   unicode-bidi: isolate;
 }
 
-/* High-value translucent frosted glass utilities */
+/* High-value translucent frosted glass utilities (Black & Yellow Edition) */
 .glass-light {
-  background: rgba(255, 255, 255, 0.62);
-  backdrop-filter: blur(22px) saturate(165%);
-  -webkit-backdrop-filter: blur(22px) saturate(165%);
-  border: 1px solid rgba(255, 255, 255, 0.72);
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.9),
-    0 20px 50px -24px rgba(23, 36, 59, 0.16);
-}
-
-.glass-dark {
-  background: rgba(255, 255, 255, 0.08);
-  backdrop-filter: blur(24px) saturate(150%);
-  -webkit-backdrop-filter: blur(24px) saturate(150%);
-  border: 1px solid rgba(255, 255, 255, 0.16);
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.22),
-    0 24px 60px -24px rgba(0, 0, 0, 0.45);
-}
-
-.glass-pill {
   background: rgba(255, 255, 255, 0.66);
-  backdrop-filter: blur(20px) saturate(170%);
-  -webkit-backdrop-filter: blur(20px) saturate(170%);
+  backdrop-filter: blur(22px) saturate(160%);
+  -webkit-backdrop-filter: blur(22px) saturate(160%);
   border: 1px solid rgba(255, 255, 255, 0.78);
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, 0.92),
-    0 12px 32px -14px rgba(23, 36, 59, 0.18);
+    0 20px 50px -24px rgba(11, 11, 13, 0.16);
+}
+
+.glass-dark {
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(24px) saturate(150%);
+  -webkit-backdrop-filter: blur(24px) saturate(150%);
+  border: 1px solid rgba(250, 204, 21, 0.2);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.16),
+    0 24px 60px -24px rgba(0, 0, 0, 0.55);
+}
+
+.glass-pill {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(20px) saturate(165%);
+  -webkit-backdrop-filter: blur(20px) saturate(165%);
+  border: 1px solid rgba(11, 11, 13, 0.08);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.92),
+    0 12px 32px -14px rgba(11, 11, 13, 0.16);
 }
 
 /* Accessible focus outlines */

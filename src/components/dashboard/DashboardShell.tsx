@@ -62,7 +62,7 @@ export function DashboardShell({
             <Link
               href={`/c/${businessSlug}`}
               target="_blank"
-              className="mt-2.5 inline-flex items-center gap-1 text-[11px] font-bold text-orange hover:underline"
+              className="mt-2.5 inline-flex items-center gap-1 text-[11px] font-bold text-navy underline decoration-orange decoration-2 underline-offset-4 hover:text-success"
             >
               <span>افتح صفحة تسجيل الزبون</span>
               <ExternalLink className="h-3 w-3" />
@@ -83,7 +83,7 @@ export function DashboardShell({
                   href={item.href}
                   className={`flex min-h-11 items-center gap-3 rounded-xl px-3.5 text-sm font-semibold transition-colors ${
                     active
-                      ? "bg-orange text-white shadow-sm"
+                      ? "bg-orange text-navy shadow-sm"
                       : "text-white/75 hover:bg-white/10 hover:text-white"
                   }`}
                 >

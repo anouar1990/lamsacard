@@ -54,7 +54,7 @@ export function WhatsAppSection() {
               {/* Header */}
               <div className="flex items-center justify-between bg-navy px-4 py-3.5 text-white">
                 <div className="flex items-center gap-3">
-                  <span className="flex h-10 w-10 items-center justify-center rounded-full bg-orange text-sm font-bold text-white">
+                  <span className="flex h-10 w-10 items-center justify-center rounded-full bg-orange text-sm font-bold text-navy">
                     دق
                   </span>
                   <div>

@@ -88,17 +88,17 @@ export function BentoFeaturesSection() {
     >
       {/* Ambient soft orbs behind glass Bento tiles */}
       <div
-        className="pointer-events-none absolute -end-20 top-20 h-[440px] w-[440px] rounded-full bg-[radial-gradient(circle_at_center,rgba(244,122,56,0.16),transparent_68%)] blur-2xl"
+        className="pointer-events-none absolute -end-20 top-20 h-[440px] w-[440px] rounded-full bg-[radial-gradient(circle_at_center,rgba(250,204,21,0.16),transparent_68%)] blur-2xl"
         aria-hidden="true"
       />
       <div
-        className="pointer-events-none absolute -start-20 bottom-20 h-[460px] w-[460px] rounded-full bg-[radial-gradient(circle_at_center,rgba(23,36,59,0.12),transparent_68%)] blur-2xl"
+        className="pointer-events-none absolute -start-20 bottom-20 h-[460px] w-[460px] rounded-full bg-[radial-gradient(circle_at_center,rgba(11,11,13,0.12),transparent_68%)] blur-2xl"
         aria-hidden="true"
       />
 
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-2xl text-center">
-          <span className="inline-block rounded-full border border-orange/25 bg-cream px-4 py-1 text-xs font-bold text-orange">
+          <span className="inline-block rounded-full border border-orange/25 bg-navy px-4 py-1 text-xs font-bold text-orange">
             كلشي لي محتاجو فبلاصة وحدة
           </span>
           <h2 className="mt-3 text-3xl font-bold text-navy sm:text-4xl">
@@ -186,7 +186,7 @@ export function BentoFeaturesSection() {
               <div className="glass-light rounded-2xl p-4">
                 <div className="flex items-center justify-between gap-2">
                   <div className="flex items-center gap-2">
-                    <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-orange text-xs font-bold text-white">
+                    <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-orange text-xs font-bold text-navy">
                       دق
                     </span>
                     <span className="text-xs font-bold text-navy">مقهى دار القهوة</span>
@@ -244,9 +244,9 @@ export function BentoFeaturesSection() {
           </div>
 
           {/* TILE D: 6 Retention Automations (Soft Cream Glass) */}
-          <div className="flex flex-col justify-between rounded-[28px] border border-white/80 bg-cream/85 p-6 shadow-[inset_0_1px_0_rgba(255,255,255,0.9),0_20px_50px_-24px_rgba(23,36,59,0.14)] backdrop-blur-xl sm:p-8 md:col-span-6">
+          <div className="flex flex-col justify-between rounded-[28px] border border-white/80 bg-cream/85 p-6 shadow-[inset_0_1px_0_rgba(255,255,255,0.9),0_20px_50px_-24px_rgba(11,11,13,0.14)] backdrop-blur-xl sm:p-8 md:col-span-6">
             <div>
-              <span className="inline-block rounded-full bg-surface px-3.5 py-1 text-xs font-bold text-orange">
+              <span className="inline-block rounded-full bg-navy px-3.5 py-1 text-xs font-bold text-orange">
                 أتمتة خدامة 24/7
               </span>
               <h3 className="mt-3 text-2xl font-bold text-navy">
@@ -265,7 +265,7 @@ export function BentoFeaturesSection() {
                     key={auto.title}
                     className="rounded-2xl border border-orange/15 bg-surface p-3.5 transition-all hover:-translate-y-0.5 hover:border-orange/45 hover:shadow-xs"
                   >
-                    <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-cream text-orange">
+                    <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-navy text-orange">
                       <Icon className="h-4 w-4" />
                     </span>
                     <p className="mt-2.5 text-xs font-bold text-navy">{auto.title}</p>
@@ -317,7 +317,7 @@ export function BentoFeaturesSection() {
           {/* TILE F: Zero-App Counter QR Kit */}
           <div className="glass-light grid items-center gap-5 overflow-hidden rounded-[28px] p-6 sm:grid-cols-12 sm:p-7 md:col-span-7">
             <div className="sm:col-span-6">
-              <span className="inline-block rounded-full bg-cream px-3 py-1 text-xs font-bold text-orange">
+              <span className="inline-block rounded-full bg-navy px-3 py-1 text-xs font-bold text-orange">
                 جاهز فالكونطوار
               </span>
               <h3 className="mt-3 text-xl font-bold text-navy">

@@ -51,7 +51,7 @@ export function IndustriesSection() {
     <section id="industries" className="scroll-mt-24 bg-surface py-20 sm:py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-2xl text-center">
-          <span className="inline-block rounded-full border border-orange/25 bg-cream px-4 py-1 text-xs font-bold text-orange">
+          <span className="inline-block rounded-full border border-orange/25 bg-navy px-4 py-1 text-xs font-bold text-orange">
             حلول لكل قطاع
           </span>
           <h2 className="mt-3 text-3xl font-bold text-navy sm:text-4xl">
@@ -91,7 +91,7 @@ export function IndustriesSection() {
 
                   <div className="p-5">
                     <div className="flex items-center gap-2.5">
-                      <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-cream text-orange transition-colors group-hover:bg-orange group-hover:text-white">
+                      <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-navy text-orange transition-colors group-hover:bg-orange group-hover:text-navy">
                         <Icon className="h-4 w-4" />
                       </span>
                       <h3 className="text-base font-bold text-navy">{ind.shortName}</h3>
@@ -123,7 +123,7 @@ export function IndustriesSection() {
               >
                 <div>
                   <div className="flex items-center justify-between gap-2">
-                    <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-surface text-orange shadow-2xs transition-colors group-hover:bg-orange group-hover:text-white">
+                    <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-surface text-orange shadow-2xs transition-colors group-hover:bg-orange group-hover:text-navy">
                       <Icon className="h-5 w-5" />
                     </span>
                     <span className="rounded-full bg-surface px-2.5 py-1 text-[11px] font-semibold text-success">

@@ -63,7 +63,7 @@ export default async function IndustryPage({ params }: IndustryPageProps) {
 
           <div className="grid items-center gap-10 lg:grid-cols-12">
             <div className="lg:col-span-7">
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-cream px-3.5 py-1 text-xs font-bold text-orange">
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-navy px-3.5 py-1 text-xs font-bold text-orange">
                 <Sparkles className="h-3.5 w-3.5" />
                 <span>حل مخصص لـ {industry.name}</span>
               </span>
@@ -77,7 +77,7 @@ export default async function IndustryPage({ params }: IndustryPageProps) {
               <div className="mt-8 flex flex-col gap-3.5 sm:flex-row">
                 <Link
                   href={`/onboarding?category=${industry.slug}`}
-                  className="inline-flex min-h-13 items-center justify-center gap-2 rounded-2xl bg-orange px-7 text-base font-bold text-white transition-colors hover:bg-orange-hover"
+                  className="inline-flex min-h-13 items-center justify-center gap-2 rounded-2xl bg-orange px-7 text-base font-bold text-navy transition-colors hover:bg-orange-hover"
                 >
                   <span>صايب بطاقة لـ {industry.shortName}</span>
                   <ArrowLeft className="h-4 w-4" />
@@ -188,7 +188,7 @@ export default async function IndustryPage({ params }: IndustryPageProps) {
       <section className="py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl">
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-cream px-3.5 py-1 text-xs font-bold text-orange">
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-navy px-3.5 py-1 text-xs font-bold text-orange">
               <MessageSquare className="h-3.5 w-3.5" />
               <span>أمثلة رسائل الأتمتة بالدارجة</span>
             </span>

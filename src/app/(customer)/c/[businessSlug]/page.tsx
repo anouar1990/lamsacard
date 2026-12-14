@@ -164,7 +164,7 @@ export default function CustomerJoinPage({
         {/* Merchant branded header */}
         <div
           className="rounded-t-[28px] p-6 text-white shadow-sm"
-          style={{ backgroundColor: info.business.primary_color || "#17243B" }}
+          style={{ backgroundColor: info.business.primary_color || "#0B0B0D" }}
         >
           <p className="text-xs font-semibold text-white/75">بطاقة الوفاء الرقمية</p>
           <h1 className="mt-1 text-2xl font-bold">{info.business.name}</h1>
@@ -228,7 +228,7 @@ export default function CustomerJoinPage({
               <button
                 type="submit"
                 disabled={busy}
-                className="inline-flex min-h-12 w-full cursor-pointer items-center justify-center gap-2 rounded-full bg-orange px-5 text-sm font-bold text-white hover:bg-orange-hover disabled:opacity-60"
+                className="inline-flex min-h-12 w-full cursor-pointer items-center justify-center gap-2 rounded-full bg-orange px-5 text-sm font-bold text-navy hover:bg-orange-hover disabled:opacity-60"
               >
                 {busy ? <Loader2 className="h-4 w-4 animate-spin" /> : <Smartphone className="h-4 w-4" />}
                 <span>{busy ? "جاري إرسال الرمز..." : "إرسال رمز التحقق OTP"}</span>
@@ -303,7 +303,7 @@ export default function CustomerJoinPage({
               <button
                 type="submit"
                 disabled={busy}
-                className="inline-flex min-h-12 w-full cursor-pointer items-center justify-center gap-2 rounded-full bg-orange px-5 text-sm font-bold text-white hover:bg-orange-hover disabled:opacity-60"
+                className="inline-flex min-h-12 w-full cursor-pointer items-center justify-center gap-2 rounded-full bg-orange px-5 text-sm font-bold text-navy hover:bg-orange-hover disabled:opacity-60"
               >
                 {busy ? <Loader2 className="h-4 w-4 animate-spin" /> : <ShieldCheck className="h-4 w-4" />}
                 <span>{busy ? "جاري تفعيل البطاقة..." : "افتح بطاقتي الرقمية"}</span>

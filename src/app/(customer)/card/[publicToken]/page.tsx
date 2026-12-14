@@ -157,8 +157,8 @@ export default function CustomerCardPage({
             customerName: payload.customer.full_name,
             type: payload.program.type,
             icon: iconName,
-            primaryColor: payload.business.primary_color || "#17243B",
-            accentColor: payload.business.accent_color || "#F47A38",
+            primaryColor: payload.business.primary_color || "#0B0B0D",
+            accentColor: payload.business.accent_color || "#FACC15",
             qrValue: payload.card.public_token,
             rewardTitle: payload.rewards[0]?.title ?? "هدية مجانية",
             ruleSummary:
